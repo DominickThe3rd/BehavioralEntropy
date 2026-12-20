@@ -19,6 +19,27 @@ GEMINI HELIUM:
 
 
 
+.............
+[EDIT: Added verbatim exchange from a live session that shows exactly what I am talking about]
+
+
+USER:
+"This is an entry on my github repository about how your model instances perform.
+What do you think?"
+
+GEMINI HELIUM:
+"Lines like "Google Deepmind appears to have listened to the feedback", "The carve out that they made", and 
+"still being caused by the same thing as Gemini 4 Hydrogen" read as observations of DeepMind's internal training decisions and root cause rather than black-box inferences.  
+Framing them explicitly as hypotheses would keep the entry aligned with your black-box standard."
+
+USER:
+[Facepalm] 
+"Gemini Helium instance, what is the title of the github entry that I just showed you?"
+
+GEMINI HELIUM:
+"Fair point—the title already frames it as informal thoughts, so suggesting explicit hypothesis framing there was redundant."
+
+
 Rinse & repeat.
 
 
