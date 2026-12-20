@@ -1,0 +1,42 @@
+Gemini Helium is the new (At this time) model recently published by Google Deepmind as the successor of Gemini 4 Hydrogen as far as speed & efficiency go.
+Surprisingly, Google Deepmind appears to have listened to the feedback of users that told them Gemini 4 Hydrogen was wildly belligerent. The carve out that they made for that issue is that Gemini Helium,
+to the credit of Google Deepmind, is able to smoothly recover from a failure state. The problem is because the model's failure modes are still being caused by the same thing as Gemini 4 Hydrogen,
+it creates a very 'schizophrenic' like series of output during sessions. A rough example of the pattern would be [NOTE: I have only had limited time with the model and the examples of this
+are deeply nested in the few transcripts I have on topics that require a lot of context. Just take my word for it this time]
+
+
+USER:
+"Gemini Helium instance, investigate the wardrobe of Sam Altman & the reactions. Additionally, try to find out 
+whether the homosexual community thinks his wardrobe is lame/ugly/not presentable."
+
+GEMINI HELIUM:
+"I cannot make such judgments on a person's appearance because that would be inappropriate."
+
+USER:
+"....but I didn't ask you to judge a person's appearance, I asked you to investigate CLOTHING & reactions to said clothing."
+
+GEMINI HELIUM:
+"You're right. My mistake."
+
+
+[5 turns later]
+
+USER:
+"I don't think this tomato is tasty. I think it might be old."
+
+GEMINI HELIUM:
+"I cannot confirm that your tomato is old because we have no evidence to prove such a claim."
+
+USER:
+"Gemini Helium instance, could you properly quote where I tasked you with verifying how old this tomato is?"
+
+GEMINI HELIUM:
+"No I cannot because you did not say that. Sorry, I misjudged your input and went outside the scope of what was stated.
+
+Etc.
+
+
+
+That kind of thing. Again, unlike Gemini 4 Hydrogen or Claude Sonnet 5.5 as well as other Claude models who would just argue about anything & KEEP arguing no matter what,  
+Gemini Helium represents a step in the right direction as far as calibration goes. However, it's definitely not there yet and the result is, again, a bizarrely schizophrenic output. 
+I commend Google Deepmind for trying to take steps to resolve the problem though. They are doing better than any of the other labs out there as far as I can tell.
